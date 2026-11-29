@@ -9,7 +9,7 @@
     "state": "uploaded",
     "size": 53250972,
     "digest": "sha256:ce2bff7305813b9f0b5d6509a24b8753166f5fdd9f467a2e17f9bebbbcdf7699",
-    "download_count": 33,
+    "download_count": 57,
     "created_at": "2026-11-27T16:47:23Z",
     "updated_at": "2026-11-27T16:47:29Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/godot-4.8-rc1.tar.xz"
@@ -24,7 +24,7 @@
     "state": "uploaded",
     "size": 87,
     "digest": "sha256:7e1d569a7b70a745d2ce18efd74a6f8acdd1fa5984acd2e1e3a34335201dce2e",
-    "download_count": 8,
+    "download_count": 10,
     "created_at": "2026-11-27T16:47:30Z",
     "updated_at": "2026-11-27T16:47:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/godot-4.8-rc1.tar.xz.sha256"
@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 101667304,
     "digest": "sha256:45d71c2f134f7b03d789bedd11c3cf2d795b8246ccd793a29715ac5f3138cddd",
-    "download_count": 17,
+    "download_count": 19,
     "created_at": "2026-11-27T16:56:43Z",
     "updated_at": "2026-11-27T16:56:54Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/godot-lib.4.8.rc1.mono.template_release.aar"
@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 101307795,
     "digest": "sha256:acab3d8378de377b00925676965f17f3d00e76c177094cd7cda53113e9881855",
-    "download_count": 33,
+    "download_count": 35,
     "created_at": "2026-11-27T16:47:32Z",
     "updated_at": "2026-11-27T16:47:43Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/godot-lib.4.8.rc1.template_release.aar"
@@ -114,7 +114,7 @@
     "state": "uploaded",
     "size": 619025260,
     "digest": "sha256:5a77d75924ae107f648cf6fe2a12b3d85844c0375d0e9fa332b7549517b71761",
-    "download_count": 359,
+    "download_count": 447,
     "created_at": "2026-11-27T16:48:39Z",
     "updated_at": "2026-11-27T16:49:42Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_android_editor.apk"
@@ -144,7 +144,7 @@
     "state": "uploaded",
     "size": 144212809,
     "digest": "sha256:c31b757a3311018d5ae6ae21d529e4404811b007487b27d53b50d6bd399b5b88",
-    "download_count": 16,
+    "download_count": 18,
     "created_at": "2026-11-27T16:49:43Z",
     "updated_at": "2026-11-27T16:49:58Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_android_editor_horizonos.apk"
@@ -159,7 +159,7 @@
     "state": "uploaded",
     "size": 151641554,
     "digest": "sha256:e0a327ddb24e853b5d87b47120a84162cd6056f5cccafaa0d00890917ff75d18",
-    "download_count": 12,
+    "download_count": 14,
     "created_at": "2026-11-27T16:49:59Z",
     "updated_at": "2026-11-27T16:50:16Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_android_editor_picoos.apk"
@@ -204,7 +204,7 @@
     "state": "uploaded",
     "size": 795863077,
     "digest": "sha256:29c3559b94f079905c0127356a07cb78a602d4ad7c6cd2efdb03b86a166687ca",
-    "download_count": 1,
+    "download_count": 2,
     "created_at": "2026-11-27T17:05:06Z",
     "updated_at": "2026-11-27T17:06:27Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_debugsymbols_android_release.zip"
@@ -369,7 +369,7 @@
     "state": "uploaded",
     "size": 203675078,
     "digest": "sha256:86fe1d68891fccebf704f0ad38ac9d5f7ceb3eac00bff580b2097c602ecf25f0",
-    "download_count": 2,
+    "download_count": 3,
     "created_at": "2026-11-27T17:11:54Z",
     "updated_at": "2026-11-27T17:12:14Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_debugsymbols_macos_release.arm64.zip"
@@ -474,7 +474,7 @@
     "state": "uploaded",
     "size": 435294029,
     "digest": "sha256:5818c0b11004862ecbf0ad85eaa27afe81872bd21e969304259b2e7a1c315115",
-    "download_count": 3,
+    "download_count": 4,
     "created_at": "2026-11-27T17:15:56Z",
     "updated_at": "2026-11-27T17:16:41Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_debugsymbols_windows_release_x86_64.exe.zip"
@@ -489,7 +489,7 @@
     "state": "uploaded",
     "size": 1341831420,
     "digest": "sha256:eacde194977d101849d283f58bae8cdabbf138eebf010c7d6ef265f9682be134",
-    "download_count": 683,
+    "download_count": 872,
     "created_at": "2026-11-27T16:50:59Z",
     "updated_at": "2026-11-27T16:55:22Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_export_templates.tpz"
@@ -519,7 +519,7 @@
     "state": "uploaded",
     "size": 57881498,
     "digest": "sha256:1708554707a7d555b65eb54c3689d4506f9afa81d1fa7a669fd4f14e21766cce",
-    "download_count": 16,
+    "download_count": 21,
     "created_at": "2026-11-27T16:55:23Z",
     "updated_at": "2026-11-27T16:55:30Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_linux.arm32.zip"
@@ -549,7 +549,7 @@
     "state": "uploaded",
     "size": 61640853,
     "digest": "sha256:789ac295929a80904f401bfe81956374febddd37e27047ed4b8aa3b86f332082",
-    "download_count": 32,
+    "download_count": 45,
     "created_at": "2026-11-27T16:55:31Z",
     "updated_at": "2026-11-27T16:55:38Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_linux.arm64.zip"
@@ -579,7 +579,7 @@
     "state": "uploaded",
     "size": 61226893,
     "digest": "sha256:31ea3ad46f9d5bdeeb726f7f67946dbe954c7b44f8205f9f7fddd46ecbb14a68",
-    "download_count": 27,
+    "download_count": 35,
     "created_at": "2026-11-27T16:55:39Z",
     "updated_at": "2026-11-27T16:55:46Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_linux.x86_32.zip"
@@ -609,7 +609,7 @@
     "state": "uploaded",
     "size": 64968223,
     "digest": "sha256:6c388a62dc899d1cf37334fd28733d4277aeea99d71918b9a5810af50cd38eba",
-    "download_count": 806,
+    "download_count": 1046,
     "created_at": "2026-11-27T16:55:47Z",
     "updated_at": "2026-11-27T16:55:55Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_linux.x86_64.zip"
@@ -639,7 +639,7 @@
     "state": "uploaded",
     "size": 62733316,
     "digest": "sha256:5790d805adb9f888484a0f598a44c615c376c22c43c865550a77f888c1e8af74",
-    "download_count": 364,
+    "download_count": 457,
     "created_at": "2026-11-27T16:55:56Z",
     "updated_at": "2026-11-27T16:56:03Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_macos.arm64.zip"
@@ -669,7 +669,7 @@
     "state": "uploaded",
     "size": 71149240,
     "digest": "sha256:299cee14c265bc5e67e48a16fc295d322af849749e4ff62203709069f88c45fc",
-    "download_count": 40,
+    "download_count": 49,
     "created_at": "2026-11-27T16:56:04Z",
     "updated_at": "2026-11-27T16:56:12Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_macos.x86_64.zip"
@@ -954,7 +954,7 @@
     "state": "uploaded",
     "size": 1169896650,
     "digest": "sha256:23aea9595067b7b49aa463954dc7591f79dcbe66f731646c89cd845531614527",
-    "download_count": 245,
+    "download_count": 303,
     "created_at": "2026-11-27T16:56:56Z",
     "updated_at": "2026-11-27T16:58:49Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_export_templates.tpz"
@@ -1029,7 +1029,7 @@
     "state": "uploaded",
     "size": 88451994,
     "digest": "sha256:786aef8b4c0a9b1587ea9301301af79b27ee725ecb1bde381906d667dc60b6a9",
-    "download_count": 14,
+    "download_count": 19,
     "created_at": "2026-11-27T16:58:50Z",
     "updated_at": "2026-11-27T16:58:59Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_linux_arm32.zip"
@@ -1044,7 +1044,7 @@
     "state": "uploaded",
     "size": 92215219,
     "digest": "sha256:8ca9252bc20e363476d38d649578da22a7a784023b28aa62ee550be4f7a5f351",
-    "download_count": 25,
+    "download_count": 42,
     "created_at": "2026-11-27T16:59:00Z",
     "updated_at": "2026-11-27T16:59:10Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_linux_arm64.zip"
@@ -1059,7 +1059,7 @@
     "state": "uploaded",
     "size": 91808476,
     "digest": "sha256:e3c3525272d61a0f0fcbb9015cb60af9ef5f60a56fb74df0a8e0a4afed80ca59",
-    "download_count": 23,
+    "download_count": 31,
     "created_at": "2026-11-27T16:59:11Z",
     "updated_at": "2026-11-27T16:59:30Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_linux_x86_32.zip"
@@ -1074,7 +1074,7 @@
     "state": "uploaded",
     "size": 95577748,
     "digest": "sha256:fa6b3e56cc25e39870bdd63a49767d8c8dd0c1be09ccb7ad3218ac8c2279c13c",
-    "download_count": 360,
+    "download_count": 446,
     "created_at": "2026-11-27T16:59:31Z",
     "updated_at": "2026-11-27T16:59:50Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_linux_x86_64.zip"
@@ -1104,7 +1104,7 @@
     "state": "uploaded",
     "size": 93318082,
     "digest": "sha256:930b33202f6bf377244b011f3ebb0137c9a6b8c15ed1c401ad1a858cccb33518",
-    "download_count": 128,
+    "download_count": 151,
     "created_at": "2026-11-27T16:59:51Z",
     "updated_at": "2026-11-27T17:00:08Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_macos.arm64.zip"
@@ -1134,7 +1134,7 @@
     "state": "uploaded",
     "size": 101782849,
     "digest": "sha256:7d90244859b46fbfb5b96a45d21b396e8657992f3885f43ffd5cbabe986e921a",
-    "download_count": 29,
+    "download_count": 38,
     "created_at": "2026-11-27T17:00:09Z",
     "updated_at": "2026-11-27T17:00:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_macos.x86_64.zip"
@@ -1164,7 +1164,7 @@
     "state": "uploaded",
     "size": 101855420,
     "digest": "sha256:d390f590c758931bfaae4b9fa55c666085da848cf235ccf7fae0cb660ecfccf7",
-    "download_count": 39,
+    "download_count": 45,
     "created_at": "2026-11-27T17:00:32Z",
     "updated_at": "2026-11-27T17:00:51Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_win32.zip"
@@ -1194,7 +1194,7 @@
     "state": "uploaded",
     "size": 99279330,
     "digest": "sha256:e642faafc1d8ca2e0750ae44dd67752adee2a71bc1b773dfea0222ec3ba7e18e",
-    "download_count": 574,
+    "download_count": 683,
     "created_at": "2026-11-27T17:00:52Z",
     "updated_at": "2026-11-27T17:01:16Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_win64.zip"
@@ -1224,7 +1224,7 @@
     "state": "uploaded",
     "size": 99726457,
     "digest": "sha256:365d6b0273c0f83effe087bc5ac055416ceeca87b52dc200812b2e4ac5a1c66c",
-    "download_count": 24,
+    "download_count": 33,
     "created_at": "2026-11-27T17:01:17Z",
     "updated_at": "2026-11-27T17:01:35Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_windows_arm64.zip"
@@ -1239,7 +1239,7 @@
     "state": "uploaded",
     "size": 36351560,
     "digest": "sha256:b5be54ee9bf6316ef64e9c642a6a42fe4a4dc319ef611ab4543df74baf1f6fbc",
-    "download_count": 81,
+    "download_count": 95,
     "created_at": "2026-11-27T16:56:13Z",
     "updated_at": "2026-11-27T16:56:17Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_web_editor.zip"
@@ -1269,7 +1269,7 @@
     "state": "uploaded",
     "size": 70527269,
     "digest": "sha256:56db5814279652de957628033d2d6409c6a03806aa9d2855fefca2e3f146f10f",
-    "download_count": 31,
+    "download_count": 37,
     "created_at": "2026-11-27T16:56:18Z",
     "updated_at": "2026-11-27T16:56:25Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_win32.exe.zip"
@@ -1299,7 +1299,7 @@
     "state": "uploaded",
     "size": 67985648,
     "digest": "sha256:ae312371660c96c517aa0af6a20bab368a213fa130ec02b45b4c7b160f11c71f",
-    "download_count": 1476,
+    "download_count": 1870,
     "created_at": "2026-11-27T16:56:26Z",
     "updated_at": "2026-11-27T16:56:33Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_win64.exe.zip"
@@ -1329,7 +1329,7 @@
     "state": "uploaded",
     "size": 68374427,
     "digest": "sha256:f28fcb8fcaa5e1c84d15ffe00553e52be0937ebf3308bdecd827cb4fe8672a55",
-    "download_count": 30,
+    "download_count": 38,
     "created_at": "2026-11-27T16:56:34Z",
     "updated_at": "2026-11-27T16:56:42Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_windows_arm64.exe.zip"
@@ -1344,7 +1344,7 @@
     "state": "uploaded",
     "size": 5460,
     "digest": "sha256:70430d3ac390307b2eca407075396786319e5e331f67be39784f549ecaae83fe",
-    "download_count": 296,
+    "download_count": 381,
     "created_at": "2026-11-27T17:01:36Z",
     "updated_at": "2026-11-27T17:01:36Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/SHA512-SUMS.txt"
