@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 100679893,
     "digest": "sha256:befe30b95f891e618d20641bdd8139d9d932f5e9b0ccd2cef62a27f5f3a2a8e5",
-    "download_count": 192,
+    "download_count": 194,
     "created_at": "2026-03-20T21:38:38Z",
     "updated_at": "2026-03-20T21:38:52Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6.2-rc2/godot-lib.4.6.2.rc2.mono.template_release.aar"
@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 100337236,
     "digest": "sha256:ae3bf8edd23d3320442a80cf2daa889fbafd849db442d204f8cfd3c179d83ca6",
-    "download_count": 358,
+    "download_count": 359,
     "created_at": "2026-03-20T21:25:58Z",
     "updated_at": "2026-03-20T21:26:13Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6.2-rc2/godot-lib.4.6.2.rc2.template_release.aar"
@@ -144,7 +144,7 @@
     "state": "uploaded",
     "size": 167916778,
     "digest": "sha256:ba8777676cc5e246b84fc59f552c24bac36f55b507c77a2c876ed7a7f156db10",
-    "download_count": 9,
+    "download_count": 11,
     "created_at": "2026-03-20T21:33:33Z",
     "updated_at": "2026-03-20T21:34:00Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6.2-rc2/Godot_v4.6.2-rc2_android_editor_picoos.apk"
@@ -219,7 +219,7 @@
     "state": "uploaded",
     "size": 71802557,
     "digest": "sha256:28f375c9c7642873d72b3c624e9ff561857e7b6ec84875fbe3f50b22455284bf",
-    "download_count": 798,
+    "download_count": 800,
     "created_at": "2026-03-20T21:37:22Z",
     "updated_at": "2026-03-20T21:37:32Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6.2-rc2/Godot_v4.6.2-rc2_linux.x86_64.zip"
@@ -264,7 +264,7 @@
     "state": "uploaded",
     "size": 97608834,
     "digest": "sha256:2ed6c65ba5f4dd0967a0662e9550f8e058184358db93967220e793a2e2ab5a1c",
-    "download_count": 17,
+    "download_count": 20,
     "created_at": "2026-03-20T21:41:33Z",
     "updated_at": "2026-03-20T21:41:46Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6.2-rc2/Godot_v4.6.2-rc2_mono_linux_arm32.zip"
@@ -309,7 +309,7 @@
     "state": "uploaded",
     "size": 100885441,
     "digest": "sha256:968b7548d2b3e88f70f2674efe0b9c1f4648209c1d269cd0f4dc70cf18b0cace",
-    "download_count": 774,
+    "download_count": 776,
     "created_at": "2026-03-20T21:42:18Z",
     "updated_at": "2026-03-20T21:42:32Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6.2-rc2/Godot_v4.6.2-rc2_mono_linux_x86_64.zip"
@@ -399,7 +399,7 @@
     "state": "uploaded",
     "size": 81557339,
     "digest": "sha256:45409b1343ffd393982d79d53a286e26b150f4cb52f8aaf9cb82bd60ed0ea661",
-    "download_count": 837,
+    "download_count": 839,
     "created_at": "2026-03-20T21:38:02Z",
     "updated_at": "2026-03-20T21:38:13Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6.2-rc2/Godot_v4.6.2-rc2_win32.exe.zip"

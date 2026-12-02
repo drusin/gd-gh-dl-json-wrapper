@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 100485325,
     "digest": "sha256:a310ac2fdd3fa9bb608f9e8c4e3395f5b8c71cbc9fbd30642c60b5b7e624bbff",
-    "download_count": 237,
+    "download_count": 239,
     "created_at": "2025-12-10T23:28:01Z",
     "updated_at": "2025-12-10T23:28:14Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-beta1/godot-lib.4.6.beta1.mono.template_release.aar"
@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 100142961,
     "digest": "sha256:3ab22582b5166c9d097b50b83542770169a9d1b125e0cd164e982b08d09ebd01",
-    "download_count": 471,
+    "download_count": 472,
     "created_at": "2025-12-10T23:15:49Z",
     "updated_at": "2025-12-10T23:16:08Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-beta1/godot-lib.4.6.beta1.template_release.aar"
@@ -159,7 +159,7 @@
     "state": "uploaded",
     "size": 1245361869,
     "digest": "sha256:c5e5a0aa64b6030cbda6a2dc2eea0ff98d94e0b266c2293674574122c7edd7be",
-    "download_count": 1814,
+    "download_count": 1816,
     "created_at": "2025-12-10T23:23:34Z",
     "updated_at": "2025-12-10T23:26:14Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-beta1/Godot_v4.6-beta1_export_templates.tpz"
@@ -219,7 +219,7 @@
     "state": "uploaded",
     "size": 70538702,
     "digest": "sha256:ba6a15e89d09e705a1dfae37ab8350a856c3e160cf4d68b1f967e2f94bb92d3d",
-    "download_count": 3289,
+    "download_count": 3294,
     "created_at": "2025-12-10T23:26:46Z",
     "updated_at": "2025-12-10T23:26:55Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-beta1/Godot_v4.6-beta1_linux.x86_64.zip"
@@ -309,7 +309,7 @@
     "state": "uploaded",
     "size": 99542398,
     "digest": "sha256:39c482fb051cd5e53384b1fca91b1e01445e117c278f8b0af3b45859f16adcf6",
-    "download_count": 1792,
+    "download_count": 1794,
     "created_at": "2025-12-10T23:31:28Z",
     "updated_at": "2025-12-10T23:31:42Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-beta1/Godot_v4.6-beta1_mono_linux_x86_64.zip"
@@ -324,7 +324,7 @@
     "state": "uploaded",
     "size": 188171937,
     "digest": "sha256:1733accd0464ec81f4bfcccc257482e9621d5c1f17ec90f91bb0bd362fb6f354",
-    "download_count": 1665,
+    "download_count": 1667,
     "created_at": "2025-12-10T23:31:43Z",
     "updated_at": "2025-12-10T23:32:08Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-beta1/Godot_v4.6-beta1_mono_macos.universal.zip"
@@ -399,7 +399,7 @@
     "state": "uploaded",
     "size": 79542598,
     "digest": "sha256:d05b9640ae1693c90f6ec84ce75206897807e93ac8a84990e029699d671d4fc2",
-    "download_count": 1641,
+    "download_count": 1642,
     "created_at": "2025-12-10T23:27:26Z",
     "updated_at": "2025-12-10T23:27:37Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-beta1/Godot_v4.6-beta1_win32.exe.zip"
