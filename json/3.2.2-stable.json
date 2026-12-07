@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 461710702,
     "digest": null,
-    "download_count": 18625,
+    "download_count": 18630,
     "created_at": "2023-09-19T13:20:52Z",
     "updated_at": "2023-09-19T13:21:47Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.2.2-stable/Godot_v3.2.2-stable_export_templates.tpz"
@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 28310727,
     "digest": null,
-    "download_count": 1096,
+    "download_count": 1098,
     "created_at": "2023-09-19T13:21:52Z",
     "updated_at": "2023-09-19T13:22:03Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.2.2-stable/Godot_v3.2.2-stable_linux_headless.64.zip"
@@ -69,7 +69,7 @@
     "state": "uploaded",
     "size": 13080270,
     "digest": null,
-    "download_count": 465,
+    "download_count": 467,
     "created_at": "2023-09-19T13:22:04Z",
     "updated_at": "2023-09-19T13:22:05Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.2.2-stable/Godot_v3.2.2-stable_linux_server.64.zip"
@@ -264,7 +264,7 @@
     "state": "uploaded",
     "size": 59538328,
     "digest": null,
-    "download_count": 663,
+    "download_count": 667,
     "created_at": "2023-09-19T13:24:20Z",
     "updated_at": "2023-09-19T13:24:24Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.2.2-stable/Godot_v3.2.2-stable_mono_win32.zip"
@@ -279,7 +279,7 @@
     "state": "uploaded",
     "size": 59288480,
     "digest": null,
-    "download_count": 3948,
+    "download_count": 3950,
     "created_at": "2023-09-19T13:24:29Z",
     "updated_at": "2023-09-19T13:24:34Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.2.2-stable/Godot_v3.2.2-stable_mono_win64.zip"
@@ -294,7 +294,7 @@
     "state": "uploaded",
     "size": 76034748,
     "digest": null,
-    "download_count": 510,
+    "download_count": 521,
     "created_at": "2023-09-19T13:24:35Z",
     "updated_at": "2023-09-19T13:24:40Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.2.2-stable/Godot_v3.2.2-stable_mono_x11_32.zip"
@@ -309,7 +309,7 @@
     "state": "uploaded",
     "size": 76980383,
     "digest": null,
-    "download_count": 871,
+    "download_count": 873,
     "created_at": "2023-09-19T13:24:42Z",
     "updated_at": "2023-09-19T13:24:48Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.2.2-stable/Godot_v3.2.2-stable_mono_x11_64.zip"
