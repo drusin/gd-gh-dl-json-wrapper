@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 99750516,
     "digest": "sha256:5990ff923de1805dcd5fa991cfb1b00f29b3f986996bf35190c2094fe4a16216",
-    "download_count": 412,
+    "download_count": 414,
     "created_at": "2025-12-02T00:44:24Z",
     "updated_at": "2025-12-02T00:44:38Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-dev5/godot-lib.4.6.dev5.template_release.aar"
@@ -354,7 +354,7 @@
     "state": "uploaded",
     "size": 107046838,
     "digest": "sha256:0cb2b8d2f5e06f3c596fb14ce42296e4f65df396bd4bbcff9fe797190f678e12",
-    "download_count": 1690,
+    "download_count": 1691,
     "created_at": "2025-12-02T01:00:56Z",
     "updated_at": "2025-12-02T01:01:10Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-dev5/Godot_v4.6-dev5_mono_win64.zip"
@@ -414,7 +414,7 @@
     "state": "uploaded",
     "size": 77312429,
     "digest": "sha256:5d7a89f4378d5a69fef21713b9a1ffa6b6aa8c96582e08998c57d66c69e6b582",
-    "download_count": 3590,
+    "download_count": 3591,
     "created_at": "2025-12-02T00:56:07Z",
     "updated_at": "2025-12-02T00:56:17Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-dev5/Godot_v4.6-dev5_win64.exe.zip"
@@ -444,7 +444,7 @@
     "state": "uploaded",
     "size": 4849,
     "digest": "sha256:528ec233a9570e98535b35ebe2c354af30a3b8c71acdca33bbcc3138329bba12",
-    "download_count": 832,
+    "download_count": 833,
     "created_at": "2025-12-02T01:01:26Z",
     "updated_at": "2025-12-02T01:01:27Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.6-dev5/SHA512-SUMS.txt"

@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 103100348,
     "digest": "sha256:c4cf8746b4011990938de9883bd8030359786515fbb0a4acca0541a2bc06b92b",
-    "download_count": 446,
+    "download_count": 448,
     "created_at": "2026-05-21T20:01:04Z",
     "updated_at": "2026-05-21T20:01:20Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.7-beta3/godot-lib.4.7.beta3.template_release.aar"
@@ -279,7 +279,7 @@
     "state": "uploaded",
     "size": 72365119,
     "digest": "sha256:40bc29bf68c8b9412225afa4b2b1e6560f41b2fc814686c423744580a18a6dc9",
-    "download_count": 2774,
+    "download_count": 2784,
     "created_at": "2026-05-21T20:14:07Z",
     "updated_at": "2026-05-21T20:14:18Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.7-beta3/Godot_v4.7-beta3_linux.x86_64.zip"
@@ -414,7 +414,7 @@
     "state": "uploaded",
     "size": 111021473,
     "digest": "sha256:44e697b16db215bcd868a6decf5f08bef24b5c3ef01c0b3dc66820472d49e6f6",
-    "download_count": 511,
+    "download_count": 512,
     "created_at": "2026-05-21T20:20:14Z",
     "updated_at": "2026-05-21T20:20:30Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.7-beta3/Godot_v4.7-beta3_mono_win64.zip"
@@ -474,7 +474,7 @@
     "state": "uploaded",
     "size": 80468347,
     "digest": "sha256:affcba39954d6aa1ad093958dd1a1251e00b95ba577eb6cdd4febf66599530e7",
-    "download_count": 732,
+    "download_count": 733,
     "created_at": "2026-05-21T20:15:04Z",
     "updated_at": "2026-05-21T20:15:15Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.7-beta3/Godot_v4.7-beta3_win64.exe.zip"
@@ -504,7 +504,7 @@
     "state": "uploaded",
     "size": 5583,
     "digest": "sha256:e2c33b58e2ec482dfdad807157f978ea4a99c3a8002553a0f301ad9c62c68bff",
-    "download_count": 454,
+    "download_count": 455,
     "created_at": "2026-05-21T20:20:47Z",
     "updated_at": "2026-05-21T20:20:47Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.7-beta3/SHA512-SUMS.txt"
