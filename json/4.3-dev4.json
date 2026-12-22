@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 82715384,
     "digest": null,
-    "download_count": 307,
+    "download_count": 314,
     "created_at": "2024-02-29T14:12:26Z",
     "updated_at": "2024-02-29T14:12:38Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.3-dev4/godot-lib.4.3.dev4.mono.template_release.aar"
@@ -114,7 +114,7 @@
     "state": "uploaded",
     "size": 43876527,
     "digest": null,
-    "download_count": 470,
+    "download_count": 471,
     "created_at": "2024-02-29T13:25:43Z",
     "updated_at": "2024-02-29T13:25:49Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.3-dev4/Godot_v4.3-dev4_linux.arm32.zip"
@@ -144,7 +144,7 @@
     "state": "uploaded",
     "size": 47045932,
     "digest": null,
-    "download_count": 518,
+    "download_count": 521,
     "created_at": "2024-02-29T13:25:57Z",
     "updated_at": "2024-02-29T13:26:04Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.3-dev4/Godot_v4.3-dev4_linux.x86_32.zip"
@@ -174,7 +174,7 @@
     "state": "uploaded",
     "size": 96485555,
     "digest": null,
-    "download_count": 1306,
+    "download_count": 1309,
     "created_at": "2024-02-29T13:26:12Z",
     "updated_at": "2024-02-29T13:26:25Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.3-dev4/Godot_v4.3-dev4_macos.universal.zip"
@@ -204,7 +204,7 @@
     "state": "uploaded",
     "size": 63324212,
     "digest": null,
-    "download_count": 461,
+    "download_count": 464,
     "created_at": "2024-02-29T14:14:35Z",
     "updated_at": "2024-02-29T14:20:43Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.3-dev4/Godot_v4.3-dev4_mono_linux_arm32.zip"
@@ -294,7 +294,7 @@
     "state": "uploaded",
     "size": 72550214,
     "digest": null,
-    "download_count": 3272,
+    "download_count": 3284,
     "created_at": "2024-02-29T14:21:56Z",
     "updated_at": "2024-02-29T14:22:06Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.3-dev4/Godot_v4.3-dev4_mono_win64.zip"
@@ -339,7 +339,7 @@
     "state": "uploaded",
     "size": 52353786,
     "digest": null,
-    "download_count": 5190,
+    "download_count": 5204,
     "created_at": "2024-02-29T13:26:49Z",
     "updated_at": "2024-02-29T14:12:25Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.3-dev4/Godot_v4.3-dev4_win64.exe.zip"
