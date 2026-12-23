@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 575830407,
     "digest": null,
-    "download_count": 492,
+    "download_count": 498,
     "created_at": "2023-09-19T17:39:25Z",
     "updated_at": "2023-09-19T17:39:52Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_export_templates.tpz"
@@ -84,7 +84,7 @@
     "state": "uploaded",
     "size": 14557507,
     "digest": null,
-    "download_count": 441,
+    "download_count": 442,
     "created_at": "2023-09-19T17:40:08Z",
     "updated_at": "2023-09-19T17:40:10Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_linux_server.64.zip"
@@ -114,7 +114,7 @@
     "state": "uploaded",
     "size": 15923786,
     "digest": null,
-    "download_count": 490,
+    "download_count": 492,
     "created_at": "2023-09-19T17:40:30Z",
     "updated_at": "2023-09-19T17:40:41Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_web_editor.zip"
@@ -144,7 +144,7 @@
     "state": "uploaded",
     "size": 37817956,
     "digest": null,
-    "download_count": 952,
+    "download_count": 955,
     "created_at": "2023-09-19T17:40:46Z",
     "updated_at": "2023-09-19T17:40:49Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_win64.exe.zip"
@@ -174,7 +174,7 @@
     "state": "uploaded",
     "size": 39421876,
     "digest": null,
-    "download_count": 442,
+    "download_count": 444,
     "created_at": "2023-09-19T17:40:54Z",
     "updated_at": "2023-09-19T17:40:57Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_x11.64.zip"
@@ -219,7 +219,7 @@
     "state": "uploaded",
     "size": 46432567,
     "digest": null,
-    "download_count": 433,
+    "download_count": 437,
     "created_at": "2023-09-19T17:41:03Z",
     "updated_at": "2023-09-19T17:41:05Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/godot-lib.3.5.rc8.release.aar"
@@ -234,7 +234,7 @@
     "state": "uploaded",
     "size": 660159046,
     "digest": null,
-    "download_count": 425,
+    "download_count": 429,
     "created_at": "2023-09-19T17:41:08Z",
     "updated_at": "2023-09-19T17:42:14Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_mono_export_templates.tpz"
@@ -249,7 +249,7 @@
     "state": "uploaded",
     "size": 69185221,
     "digest": null,
-    "download_count": 465,
+    "download_count": 468,
     "created_at": "2023-09-19T17:42:15Z",
     "updated_at": "2023-09-19T17:42:19Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_mono_linux_headless_64.zip"
@@ -279,7 +279,7 @@
     "state": "uploaded",
     "size": 100900963,
     "digest": null,
-    "download_count": 475,
+    "download_count": 477,
     "created_at": "2023-09-19T17:42:23Z",
     "updated_at": "2023-09-19T17:42:29Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_mono_osx.universal.zip"
@@ -294,7 +294,7 @@
     "state": "uploaded",
     "size": 61101209,
     "digest": null,
-    "download_count": 507,
+    "download_count": 510,
     "created_at": "2023-09-19T17:42:30Z",
     "updated_at": "2023-09-19T17:42:47Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_mono_win32.zip"
@@ -309,7 +309,7 @@
     "state": "uploaded",
     "size": 66381400,
     "digest": null,
-    "download_count": 556,
+    "download_count": 558,
     "created_at": "2023-09-19T17:42:48Z",
     "updated_at": "2023-09-19T17:42:53Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_mono_win64.zip"
@@ -324,7 +324,7 @@
     "state": "uploaded",
     "size": 66131558,
     "digest": null,
-    "download_count": 467,
+    "download_count": 470,
     "created_at": "2023-09-19T17:42:54Z",
     "updated_at": "2023-09-19T17:42:58Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/Godot_v3.5-rc8_mono_x11_32.zip"
@@ -354,7 +354,7 @@
     "state": "uploaded",
     "size": 59771290,
     "digest": null,
-    "download_count": 435,
+    "download_count": 438,
     "created_at": "2023-09-19T17:43:06Z",
     "updated_at": "2023-09-19T17:43:10Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-rc8/godot-lib.3.5.rc8.mono.release.aar"
