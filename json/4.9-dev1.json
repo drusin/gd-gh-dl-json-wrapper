@@ -9,7 +9,7 @@
     "state": "uploaded",
     "size": 57000496,
     "digest": "sha256:f1bcfa5f59b7d4d6cbd2269e325b2b46241258dd846f9a5a9b08df83238e0019",
-    "download_count": 1,
+    "download_count": 4,
     "created_at": "2026-12-23T15:21:57Z",
     "updated_at": "2026-12-23T15:22:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/godot-4.9-dev1.tar.xz"
@@ -24,7 +24,7 @@
     "state": "uploaded",
     "size": 88,
     "digest": "sha256:c74a11b43971c972a8527076b19962947d4b3ed06657839d34766cf7d285036b",
-    "download_count": 1,
+    "download_count": 4,
     "created_at": "2026-12-23T15:22:32Z",
     "updated_at": "2026-12-23T15:22:33Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/godot-4.9-dev1.tar.xz.sha256"
@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 100764756,
     "digest": "sha256:91edf94f6da4e1f036b04583546c09552042e6249f996886f5c056adae4d41ba",
-    "download_count": 4,
+    "download_count": 16,
     "created_at": "2026-12-23T15:32:40Z",
     "updated_at": "2026-12-23T15:32:52Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/godot-lib.4.9.dev1.mono.template_release.aar"
@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 100426562,
     "digest": "sha256:3e9384bf9013ea6c62c118ac6d791d37b75a1f8a68807ba9d0d3e61714a775b4",
-    "download_count": 5,
+    "download_count": 14,
     "created_at": "2026-12-23T15:22:34Z",
     "updated_at": "2026-12-23T15:22:45Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/godot-lib.4.9.dev1.template_release.aar"
@@ -69,7 +69,7 @@
     "state": "uploaded",
     "size": 102987215,
     "digest": "sha256:b3c459018db546c68e5333bd3657f83667c95025725033355c60654986da20c1",
-    "download_count": 1,
+    "download_count": 2,
     "created_at": "2026-12-23T15:22:46Z",
     "updated_at": "2026-12-23T15:23:33Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/godot-lib.4.9.dev1.template_release.perfetto.aar"
@@ -84,7 +84,7 @@
     "state": "uploaded",
     "size": 122044684,
     "digest": "sha256:e1fbc64b89876decf0bf1a765e5c13908bb48172c6c313612c2c55e1bd270854",
-    "download_count": 1,
+    "download_count": 2,
     "created_at": "2026-12-23T15:23:34Z",
     "updated_at": "2026-12-23T15:23:48Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_android_debug.perfetto.apk"
@@ -99,7 +99,7 @@
     "state": "uploaded",
     "size": 280117212,
     "digest": "sha256:51b91c5f9260d2b0d450cf34263a7a801456ba4bbe5216726aeb751ece7af43a",
-    "download_count": 1,
+    "download_count": 2,
     "created_at": "2026-12-23T15:23:49Z",
     "updated_at": "2026-12-23T15:25:16Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_android_editor.aab"
@@ -114,7 +114,7 @@
     "state": "uploaded",
     "size": 617272176,
     "digest": "sha256:73cbd031fde30645a6c2891ce97b2d8e36888e1bca4e41e2ef30e14ad6fbb822",
-    "download_count": 1,
+    "download_count": 2,
     "created_at": "2026-12-23T15:25:18Z",
     "updated_at": "2026-12-23T15:26:19Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_android_editor.apk"
@@ -129,7 +129,7 @@
     "state": "uploaded",
     "size": 1265591366,
     "digest": "sha256:5debc53a9b70d1fb0f6dd7599a8f0937167181b4267d3b036e904099b3d84ff5",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:37:49Z",
     "updated_at": "2026-12-23T15:40:02Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_android_editor.debugsymbols.zip"
@@ -144,7 +144,7 @@
     "state": "uploaded",
     "size": 144409413,
     "digest": "sha256:1db5a50b57079fb506c7b4c1479efc84f5a4b32eb52b81cf6d8e761a060a04a4",
-    "download_count": 5,
+    "download_count": 16,
     "created_at": "2026-12-23T15:26:22Z",
     "updated_at": "2026-12-23T15:26:37Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_android_editor_horizonos.apk"
@@ -159,7 +159,7 @@
     "state": "uploaded",
     "size": 151838162,
     "digest": "sha256:5a20fd03cc088af02b98e7bf3c03fb8d6145912b34ee99d3c58d45ba93d0f0ac",
-    "download_count": 4,
+    "download_count": 14,
     "created_at": "2026-12-23T15:26:38Z",
     "updated_at": "2026-12-23T15:27:20Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_android_editor_picoos.apk"
@@ -174,7 +174,7 @@
     "state": "uploaded",
     "size": 104530197,
     "digest": "sha256:df7a13b9c2203dedba11600578eeb5243f1202a06b339fc83a91b125ea805b6b",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:27:21Z",
     "updated_at": "2026-12-23T15:27:34Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_android_release.perfetto.apk"
@@ -189,7 +189,7 @@
     "state": "uploaded",
     "size": 210317374,
     "digest": "sha256:82a18254b1a1b88edb23509aec85c19eabe02a86563c8d99c12479f9cefff1ea",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:27:35Z",
     "updated_at": "2026-12-23T15:28:01Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_android_source.perfetto.zip"
@@ -204,7 +204,7 @@
     "state": "uploaded",
     "size": 786254154,
     "digest": "sha256:5c98b6a9fa9710c0cee33eb56d5ac33039e7b3d5f81de37c61341ce8f7b4d735",
-    "download_count": 0,
+    "download_count": 3,
     "created_at": "2026-12-23T15:40:03Z",
     "updated_at": "2026-12-23T15:41:22Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_android_release.zip"
@@ -219,7 +219,7 @@
     "state": "uploaded",
     "size": 319323739,
     "digest": "sha256:ea80876a7d70a8947d1243da1d3abae971a443d3f647a47bba3089fb8a8741d8",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:41:23Z",
     "updated_at": "2026-12-23T15:41:57Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_linux_debug.arm32.zip"
@@ -234,7 +234,7 @@
     "state": "uploaded",
     "size": 325842452,
     "digest": "sha256:a184da801cfe3302e11b0e5a434c2ca31e5647c77439e5d15e165d80d0a92f60",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:41:58Z",
     "updated_at": "2026-12-23T15:42:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_linux_debug.arm64.zip"
@@ -249,7 +249,7 @@
     "state": "uploaded",
     "size": 315357929,
     "digest": "sha256:0f8a8c3250f6f737fd3aacaee15198bc5b2417d2c6f4470b535f4c3ab6d6f8c0",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:42:33Z",
     "updated_at": "2026-12-23T15:43:24Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_linux_debug.x86_32.zip"
@@ -264,7 +264,7 @@
     "state": "uploaded",
     "size": 329530428,
     "digest": "sha256:c74e8b943df3f5ed654fa026f1a922b63e7d40f46b76f64e8a2d1f05fb666aff",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:43:26Z",
     "updated_at": "2026-12-23T15:43:59Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_linux_debug.x86_64.zip"
@@ -279,7 +279,7 @@
     "state": "uploaded",
     "size": 308866408,
     "digest": "sha256:8c87e68eb6f0095f80c5d278d118523a8f0a9f65c6272fb9bdffb0abbe29e13e",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:44:01Z",
     "updated_at": "2026-12-23T15:44:32Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_linux_release.arm32.zip"
@@ -294,7 +294,7 @@
     "state": "uploaded",
     "size": 316851373,
     "digest": "sha256:14406ab32f3ca6d0a8957b10f9f65bc7cd684b5ab2dfdc68afd0ba43b3f52b7a",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:44:34Z",
     "updated_at": "2026-12-23T15:45:06Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_linux_release.arm64.zip"
@@ -309,7 +309,7 @@
     "state": "uploaded",
     "size": 305909306,
     "digest": "sha256:66e367cb6fa086ea5ac4e84b42fcb91d82e1a04e4a029882db80007f500a4b70",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:45:08Z",
     "updated_at": "2026-12-23T15:45:39Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_linux_release.x86_32.zip"
@@ -324,7 +324,7 @@
     "state": "uploaded",
     "size": 320215495,
     "digest": "sha256:ab57093e1902b3e23ff67bdcbe8fed7de4b0145f9e7d20cf20d8b7449e59d0d3",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:45:40Z",
     "updated_at": "2026-12-23T15:46:13Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_linux_release.x86_64.zip"
@@ -339,7 +339,7 @@
     "state": "uploaded",
     "size": 211927445,
     "digest": "sha256:cec80709d321e7faf60dee0566d080481df8c070fbdd0cf39e64279d271b60fc",
-    "download_count": 0,
+    "download_count": 3,
     "created_at": "2026-12-23T15:46:15Z",
     "updated_at": "2026-12-23T15:46:38Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_macos_debug.arm64.zip"
@@ -354,7 +354,7 @@
     "state": "uploaded",
     "size": 212598615,
     "digest": "sha256:c11fbd94f10774bb9f44c2c5ec7ff38f891ff51a8e27736876ae9d91a70bf4ad",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:46:39Z",
     "updated_at": "2026-12-23T15:47:03Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_macos_debug.x86_64.zip"
@@ -369,7 +369,7 @@
     "state": "uploaded",
     "size": 202711752,
     "digest": "sha256:fe1798e92068cd08c927fcd47fc9827c4949d82e8ac831b9addbc1b923449cd8",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:47:04Z",
     "updated_at": "2026-12-23T15:47:43Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_macos_release.arm64.zip"
@@ -384,7 +384,7 @@
     "state": "uploaded",
     "size": 200352061,
     "digest": "sha256:48985c104f6cccbc6e945c6c0e7004cd28547821665bccc562ab93a6f8e0f868",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:47:44Z",
     "updated_at": "2026-12-23T15:48:06Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_macos_release.x86_64.zip"
@@ -399,7 +399,7 @@
     "state": "uploaded",
     "size": 227334950,
     "digest": "sha256:52a20b68c4153f85345c9d834a456d53fa241aa84e65827b9c1ccc6e046e2bc6",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:48:07Z",
     "updated_at": "2026-12-23T15:48:32Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_windows_debug_arm64.exe.zip"
@@ -414,7 +414,7 @@
     "state": "uploaded",
     "size": 405093537,
     "digest": "sha256:4a1f28cfe52e39efe91f5781e2f840666d239dfeb0f8d3b13dc01d6d3f4e4611",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:48:33Z",
     "updated_at": "2026-12-23T15:49:14Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_windows_debug_x86_32.exe.zip"
@@ -429,7 +429,7 @@
     "state": "uploaded",
     "size": 410768417,
     "digest": "sha256:f226e844942b3d103df16880544f28b0c5d775bb09a9bf968204e74e66a97286",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:49:15Z",
     "updated_at": "2026-12-23T15:49:58Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_windows_debug_x86_64.exe.zip"
@@ -444,7 +444,7 @@
     "state": "uploaded",
     "size": 217626594,
     "digest": "sha256:809e5f33b6417794ce5a821b0143557bed5fc645422b97bc9ce12e4e4393d950",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:50:00Z",
     "updated_at": "2026-12-23T15:51:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_windows_release_arm64.exe.zip"
@@ -459,7 +459,7 @@
     "state": "uploaded",
     "size": 420585617,
     "digest": "sha256:0380adf9bf48f3710156cc1e6495c210da4f13be7af5c0a7eea47c7184cbbb1b",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:51:32Z",
     "updated_at": "2026-12-23T15:54:28Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_windows_release_x86_32.exe.zip"
@@ -474,7 +474,7 @@
     "state": "uploaded",
     "size": 423611442,
     "digest": "sha256:aa43b737a6a86174c8d1810c97d346e3ee2bd8c9f92c31fdca5315aa4f196b75",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:54:29Z",
     "updated_at": "2026-12-23T15:56:39Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_debugsymbols_windows_release_x86_64.exe.zip"
@@ -489,7 +489,7 @@
     "state": "uploaded",
     "size": 1340301452,
     "digest": "sha256:72d21cdf28aa4f180a9f7094bfd95bf263e2b3c86401f91367b5823e467989e9",
-    "download_count": 38,
+    "download_count": 130,
     "created_at": "2026-12-23T15:28:02Z",
     "updated_at": "2026-12-23T15:30:21Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_export_templates.tpz"
@@ -504,7 +504,7 @@
     "state": "uploaded",
     "size": 457977246,
     "digest": "sha256:39b8ca2da4976a090e4dfab00dfe8ca9a4f939c5d490f97086411925a111adc7",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:56:40Z",
     "updated_at": "2026-12-23T15:57:35Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.arm32.debugsymbols.zip"
@@ -519,7 +519,7 @@
     "state": "uploaded",
     "size": 60218721,
     "digest": "sha256:635d0d375081957ff36422e127bdb469e3cdfd533fb296fcf3dbf4202794b600",
-    "download_count": 4,
+    "download_count": 14,
     "created_at": "2026-12-23T15:30:22Z",
     "updated_at": "2026-12-23T15:30:29Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.arm32.zip"
@@ -534,7 +534,7 @@
     "state": "uploaded",
     "size": 465664402,
     "digest": "sha256:511757e4d4a63d9cd10a17e1de4985c6b1463827de71a5b71d34a07e4ddf16b3",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:57:36Z",
     "updated_at": "2026-12-23T15:58:24Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.arm64.debugsymbols.zip"
@@ -549,7 +549,7 @@
     "state": "uploaded",
     "size": 63653306,
     "digest": "sha256:96eb69118c985faed239958e64d0b1cfd2945c1dbac22109f23e01d0af281681",
-    "download_count": 16,
+    "download_count": 67,
     "created_at": "2026-12-23T15:30:30Z",
     "updated_at": "2026-12-23T15:31:00Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.arm64.zip"
@@ -564,7 +564,7 @@
     "state": "uploaded",
     "size": 455622093,
     "digest": "sha256:8495991dd648b7620b447d1c7af2c7ab0330edd1e46c70fa326913f2e8d9c4a1",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T15:58:26Z",
     "updated_at": "2026-12-23T16:01:38Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.x86_32.debugsymbols.zip"
@@ -579,7 +579,7 @@
     "state": "uploaded",
     "size": 63358584,
     "digest": "sha256:21d90fcb14dd323ad23f154b4f037cfde123d2a189ab9c6adaec0b732f6b0f3e",
-    "download_count": 14,
+    "download_count": 64,
     "created_at": "2026-12-23T15:31:01Z",
     "updated_at": "2026-12-23T15:31:08Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.x86_32.zip"
@@ -594,7 +594,7 @@
     "state": "uploaded",
     "size": 471884722,
     "digest": "sha256:c06fe72b5dd426f68ec28bdf87966bb5a55a9fce3ab9fa412b18c15f8665844c",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:01:39Z",
     "updated_at": "2026-12-23T16:02:27Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.x86_64.debugsymbols.zip"
@@ -609,7 +609,7 @@
     "state": "uploaded",
     "size": 67012642,
     "digest": "sha256:46ed61d4329511c70ffb6650bf76b9f88ced59153422d1b5e77bc152daa5101d",
-    "download_count": 41,
+    "download_count": 204,
     "created_at": "2026-12-23T15:31:09Z",
     "updated_at": "2026-12-23T15:31:18Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.x86_64.zip"
@@ -624,7 +624,7 @@
     "state": "uploaded",
     "size": 326883942,
     "digest": "sha256:234e74ffc7ba4c35727fcf92c5f76a34583aae6aa0da44ab19423e8fb35c6597",
-    "download_count": 0,
+    "download_count": 3,
     "created_at": "2026-12-23T16:02:28Z",
     "updated_at": "2026-12-23T16:03:03Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_macos.arm64.dSYM.zip"
@@ -639,7 +639,7 @@
     "state": "uploaded",
     "size": 65983864,
     "digest": "sha256:ae8b44a4fb95df20057683fb63df128292c9cc469352d2784e1e1a165a265479",
-    "download_count": 30,
+    "download_count": 144,
     "created_at": "2026-12-23T15:31:19Z",
     "updated_at": "2026-12-23T15:31:43Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_macos.arm64.zip"
@@ -654,7 +654,7 @@
     "state": "uploaded",
     "size": 335451865,
     "digest": "sha256:65ee277a019fdc6c3c9cfc5480413952084dfb9f39d9e8dfd8a8d852ca25b181",
-    "download_count": 0,
+    "download_count": 3,
     "created_at": "2026-12-23T16:03:05Z",
     "updated_at": "2026-12-23T16:03:41Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_macos.x86_64.dSYM.zip"
@@ -669,7 +669,7 @@
     "state": "uploaded",
     "size": 72611979,
     "digest": "sha256:5a46e088234c3e047b40e177d49546333582282b0c96ecd54eeb8e0fd856e189",
-    "download_count": 18,
+    "download_count": 75,
     "created_at": "2026-12-23T15:31:44Z",
     "updated_at": "2026-12-23T15:32:01Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_macos.x86_64.zip"
@@ -684,7 +684,7 @@
     "state": "uploaded",
     "size": 321105694,
     "digest": "sha256:43f48bcddcead3389c8691a7f0922f886b32d48bf22d59ca4de95998e909ca5c",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:06:45Z",
     "updated_at": "2026-12-23T16:07:20Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_linux_debug.arm32.zip"
@@ -699,7 +699,7 @@
     "state": "uploaded",
     "size": 327753703,
     "digest": "sha256:661e029f32180ab694b16ff007475f6ed57281a84e3a33336f3c391223668e06",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:07:21Z",
     "updated_at": "2026-12-23T16:08:00Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_linux_debug.arm64.zip"
@@ -714,7 +714,7 @@
     "state": "uploaded",
     "size": 316916997,
     "digest": "sha256:f3bd69a2e8a55cf505064a54dbe46a23a9df4865de7a2ea7bb5c6507f84d8e34",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:08:01Z",
     "updated_at": "2026-12-23T16:10:04Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_linux_debug.x86_32.zip"
@@ -729,7 +729,7 @@
     "state": "uploaded",
     "size": 331377151,
     "digest": "sha256:c7fe95feaadfad199575e3c4439dd6ce6f3ae6c56f8ff6acb120165b98105520",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:10:05Z",
     "updated_at": "2026-12-23T16:10:41Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_linux_debug.x86_64.zip"
@@ -744,7 +744,7 @@
     "state": "uploaded",
     "size": 310472439,
     "digest": "sha256:f257bf7290043196ff8b70c92e011fd2d4f4f90c8426855e997c6d494cfd3180",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:10:42Z",
     "updated_at": "2026-12-23T16:11:15Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_linux_release.arm32.zip"
@@ -759,7 +759,7 @@
     "state": "uploaded",
     "size": 318378274,
     "digest": "sha256:1889d5e3f9afe7591da3b828c2700505680b4863f1ca8765d5985f2f1c5e6b33",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:11:16Z",
     "updated_at": "2026-12-23T16:11:53Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_linux_release.arm64.zip"
@@ -774,7 +774,7 @@
     "state": "uploaded",
     "size": 307240886,
     "digest": "sha256:35bb5601f4b830d7a773d6599819ffe6b9d926a0bb302ca5e4e088e32b47280d",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:11:54Z",
     "updated_at": "2026-12-23T16:12:40Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_linux_release.x86_32.zip"
@@ -789,7 +789,7 @@
     "state": "uploaded",
     "size": 321566852,
     "digest": "sha256:ef5fabea08197408548126357ede66f335f3df15e6a8a5579a39a6d92956688b",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:12:41Z",
     "updated_at": "2026-12-23T16:13:15Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_linux_release.x86_64.zip"
@@ -804,7 +804,7 @@
     "state": "uploaded",
     "size": 212717249,
     "digest": "sha256:45871f9c818f3412736affbaa5aa0bdba8ab8cd7d6d4d22a5de5736148225775",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:13:16Z",
     "updated_at": "2026-12-23T16:14:51Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_macos_debug.arm64.zip"
@@ -819,7 +819,7 @@
     "state": "uploaded",
     "size": 213386687,
     "digest": "sha256:184c918d509badd305f5203afdcfdf085232f37fa37068f3ad27d1a8a77b3b73",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:14:52Z",
     "updated_at": "2026-12-23T16:15:14Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_macos_debug.x86_64.zip"
@@ -834,7 +834,7 @@
     "state": "uploaded",
     "size": 203383742,
     "digest": "sha256:542f8db3645416046867b386c82fbc98901022453c79355c976ea100c7ae2e41",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:15:15Z",
     "updated_at": "2026-12-23T16:15:36Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_macos_release.arm64.zip"
@@ -849,7 +849,7 @@
     "state": "uploaded",
     "size": 201026460,
     "digest": "sha256:5a1b24b33bd9ec37a0acd189a68fbd8b7fa0a47a96854250981479216ed1f7a1",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:15:38Z",
     "updated_at": "2026-12-23T16:15:59Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_macos_release.x86_64.zip"
@@ -864,7 +864,7 @@
     "state": "uploaded",
     "size": 228483095,
     "digest": "sha256:5a256856c916fc30ff67d129e2d9a6e20c0cd46193e116c0083241baafabaacc",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:16:00Z",
     "updated_at": "2026-12-23T16:16:24Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_windows_debug_arm64.exe.zip"
@@ -879,7 +879,7 @@
     "state": "uploaded",
     "size": 407287407,
     "digest": "sha256:9e18179076b4969fdca06adc2bd2819dd261c6baae8b663bdfd23332dade186c",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:16:26Z",
     "updated_at": "2026-12-23T16:17:49Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_windows_debug_x86_32.exe.zip"
@@ -894,7 +894,7 @@
     "state": "uploaded",
     "size": 412989598,
     "digest": "sha256:0f4317269ced379c5dcbd8a480eba5fcf4e00e6d98d939ff308ac2b6fd89f713",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:17:50Z",
     "updated_at": "2026-12-23T16:18:34Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_windows_debug_x86_64.exe.zip"
@@ -909,7 +909,7 @@
     "state": "uploaded",
     "size": 218601386,
     "digest": "sha256:e17283a2bfe0905e19ea55a7497735f604d8871c8d29d0b9e1566788a5f54822",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:18:35Z",
     "updated_at": "2026-12-23T16:18:59Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_windows_release_arm64.exe.zip"
@@ -924,7 +924,7 @@
     "state": "uploaded",
     "size": 422703722,
     "digest": "sha256:fc5c9e293f8ccc01199a87aec0943974a1fb16d87cd6f59d2fea9040bd192052",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:19:00Z",
     "updated_at": "2026-12-23T16:19:45Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_windows_release_x86_32.exe.zip"
@@ -939,7 +939,7 @@
     "state": "uploaded",
     "size": 425701665,
     "digest": "sha256:75b16736ab7af87ce84b71e8bbfe8ca9064d259fdea5b03a2b7b4017627d7445",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:19:46Z",
     "updated_at": "2026-12-23T16:20:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_debugsymbols_windows_release_x86_64.exe.zip"
@@ -954,7 +954,7 @@
     "state": "uploaded",
     "size": 1174404620,
     "digest": "sha256:395d6337b496ddeb26b3237cb080c5f5abbd1b8ea44c688cfce13c3e7e07cebd",
-    "download_count": 13,
+    "download_count": 35,
     "created_at": "2026-12-23T15:32:53Z",
     "updated_at": "2026-12-23T15:35:05Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_export_templates.tpz"
@@ -969,7 +969,7 @@
     "state": "uploaded",
     "size": 461810600,
     "digest": "sha256:3714c3fac1ff75d180506c18e5a2a2db2d4a67b3dfb35a3aec15557c0b1ed936",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:20:32Z",
     "updated_at": "2026-12-23T16:21:20Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_linux.arm32.debugsymbols.zip"
@@ -984,7 +984,7 @@
     "state": "uploaded",
     "size": 469056484,
     "digest": "sha256:4af574066dd140a50cec2215b3ffb339343a218a501b1e8df051127fe8982665",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:21:21Z",
     "updated_at": "2026-12-23T16:22:13Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_linux.arm64.debugsymbols.zip"
@@ -999,7 +999,7 @@
     "state": "uploaded",
     "size": 458846164,
     "digest": "sha256:ba6e74c55d0045beefb136866bc60de000496341154a0a11a0b15660dc1b5091",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:22:14Z",
     "updated_at": "2026-12-23T16:23:01Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_linux.x86_32.debugsymbols.zip"
@@ -1014,7 +1014,7 @@
     "state": "uploaded",
     "size": 475242228,
     "digest": "sha256:eb57b6abe356de87f0d2abd6dd30c022652f611a0de55ad48ff0d83a27ea5cdd",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:23:03Z",
     "updated_at": "2026-12-23T16:23:50Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_linux.x86_64.debugsymbols.zip"
@@ -1029,7 +1029,7 @@
     "state": "uploaded",
     "size": 90858189,
     "digest": "sha256:b73b19845ffe37fc5aa936ec133ee4c3aebe0827b464348fd35cb9770edfa0a0",
-    "download_count": 3,
+    "download_count": 12,
     "created_at": "2026-12-23T15:35:07Z",
     "updated_at": "2026-12-23T15:35:17Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_linux_arm32.zip"
@@ -1044,7 +1044,7 @@
     "state": "uploaded",
     "size": 94302490,
     "digest": "sha256:bcccf661551c33da6e5a5a5010babb3346cdfbf1b64a7a797ef7c2f828bd0dfb",
-    "download_count": 15,
+    "download_count": 65,
     "created_at": "2026-12-23T15:35:18Z",
     "updated_at": "2026-12-23T15:35:30Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_linux_arm64.zip"
@@ -1059,7 +1059,7 @@
     "state": "uploaded",
     "size": 93985530,
     "digest": "sha256:e8bd25b78fdeac97b21bc1911ff250317fa64ff547ece81ed2db9aa03482a0b6",
-    "download_count": 15,
+    "download_count": 64,
     "created_at": "2026-12-23T15:35:31Z",
     "updated_at": "2026-12-23T15:36:08Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_linux_x86_32.zip"
@@ -1074,7 +1074,7 @@
     "state": "uploaded",
     "size": 97690074,
     "digest": "sha256:ee010295f0334194ba8f2c9e75167996ca304c3470bad5e51efab3e8feae90fa",
-    "download_count": 18,
+    "download_count": 128,
     "created_at": "2026-12-23T15:36:09Z",
     "updated_at": "2026-12-23T15:36:19Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_linux_x86_64.zip"
@@ -1089,7 +1089,7 @@
     "state": "uploaded",
     "size": 328741743,
     "digest": "sha256:8fd610b8f5e457752e069e834640fc52b5870e5b351270d013effb50a954436a",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:23:52Z",
     "updated_at": "2026-12-23T16:24:53Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_macos.arm64.dSYM.zip"
@@ -1104,7 +1104,7 @@
     "state": "uploaded",
     "size": 96646852,
     "digest": "sha256:9e1ec9ac35ea3a5a07e71f8e14d1b9078a5e1e247f541dc786bc1a22a3377f54",
-    "download_count": 20,
+    "download_count": 100,
     "created_at": "2026-12-23T15:36:20Z",
     "updated_at": "2026-12-23T15:36:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_macos.arm64.zip"
@@ -1119,7 +1119,7 @@
     "state": "uploaded",
     "size": 337448289,
     "digest": "sha256:c87faedb0acc088ede796de78c7c85a58121c2877377e2c21d177f9d77957ab0",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:24:54Z",
     "updated_at": "2026-12-23T16:25:30Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_macos.x86_64.dSYM.zip"
@@ -1134,7 +1134,7 @@
     "state": "uploaded",
     "size": 103316744,
     "digest": "sha256:ad8aa91c56ce7a658c7807b92f28b02ceb8f0e06f37807cc12a16d969fad285a",
-    "download_count": 15,
+    "download_count": 67,
     "created_at": "2026-12-23T15:36:32Z",
     "updated_at": "2026-12-23T15:36:45Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_macos.x86_64.zip"
@@ -1149,7 +1149,7 @@
     "state": "uploaded",
     "size": 589004236,
     "digest": "sha256:9e5271cec31e6629b523255011fe39cfdc7404d457bf2d8bd3c16c0e2d1ebab5",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:25:31Z",
     "updated_at": "2026-12-23T16:26:33Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_win32.exe.debugsymbols.zip"
@@ -1164,7 +1164,7 @@
     "state": "uploaded",
     "size": 103815438,
     "digest": "sha256:a220f04c7b518bea1d9e0c1e6d5e70d937d2fa031342cf957112452639d61caa",
-    "download_count": 15,
+    "download_count": 65,
     "created_at": "2026-12-23T15:36:46Z",
     "updated_at": "2026-12-23T15:37:22Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_win32.zip"
@@ -1179,7 +1179,7 @@
     "state": "uploaded",
     "size": 594853834,
     "digest": "sha256:435522abc638dc6aa0d376963ad9e1b51278fd0e92569326ef3df888099cfba1",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:26:34Z",
     "updated_at": "2026-12-23T16:27:40Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_win64.exe.debugsymbols.zip"
@@ -1194,7 +1194,7 @@
     "state": "uploaded",
     "size": 101355186,
     "digest": "sha256:4fb174b571eec7054caf6b166595939b36c997f071d0c32678af40eb79ee1513",
-    "download_count": 34,
+    "download_count": 192,
     "created_at": "2026-12-23T15:37:23Z",
     "updated_at": "2026-12-23T15:37:34Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_win64.zip"
@@ -1209,7 +1209,7 @@
     "state": "uploaded",
     "size": 358642510,
     "digest": "sha256:698d3f7cd1f4a39e799897e78884e4203fcf16aaf28bbb08f4fd280be36b80e5",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:27:41Z",
     "updated_at": "2026-12-23T16:30:41Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_windows_arm64.exe.debugsymbols.zip"
@@ -1224,7 +1224,7 @@
     "state": "uploaded",
     "size": 101164018,
     "digest": "sha256:d30e52262cd1e84a7485e08721768c1e4c9b761e357c73a2eb29d89373ca546d",
-    "download_count": 16,
+    "download_count": 65,
     "created_at": "2026-12-23T15:37:35Z",
     "updated_at": "2026-12-23T15:37:47Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_mono_windows_arm64.zip"
@@ -1239,7 +1239,7 @@
     "state": "uploaded",
     "size": 38442494,
     "digest": "sha256:5d53c60ae1bbcbbec871af707553d34c636d37e8a40854a7b9952535d61ad363",
-    "download_count": 9,
+    "download_count": 25,
     "created_at": "2026-12-23T15:32:02Z",
     "updated_at": "2026-12-23T15:32:07Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_web_editor.zip"
@@ -1254,7 +1254,7 @@
     "state": "uploaded",
     "size": 584917601,
     "digest": "sha256:a09d40097a5643002414e61b47eee124db0d390c5630cf3ae95b734348d3bd46",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:03:42Z",
     "updated_at": "2026-12-23T16:04:43Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_win32.exe.debugsymbols.zip"
@@ -1269,7 +1269,7 @@
     "state": "uploaded",
     "size": 72426611,
     "digest": "sha256:13e44f4cb74c51a643fff3093d7a1a70b25c51e1d5a8a6cd4a755a20a6539c27",
-    "download_count": 18,
+    "download_count": 68,
     "created_at": "2026-12-23T15:32:08Z",
     "updated_at": "2026-12-23T15:32:16Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_win32.exe.zip"
@@ -1284,7 +1284,7 @@
     "state": "uploaded",
     "size": 590757705,
     "digest": "sha256:a6b785d91e6ca7a246d8b11b2373fea56ceb83c3b7fe8cc6d6682c09a425322d",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:04:44Z",
     "updated_at": "2026-12-23T16:06:03Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_win64.exe.debugsymbols.zip"
@@ -1299,7 +1299,7 @@
     "state": "uploaded",
     "size": 69989428,
     "digest": "sha256:9f0bcd976b82a8ae1a3b730f1340426d33ebb4716bce2f8ad1f55680e412997d",
-    "download_count": 84,
+    "download_count": 432,
     "created_at": "2026-12-23T15:32:17Z",
     "updated_at": "2026-12-23T15:32:26Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_win64.exe.zip"
@@ -1314,7 +1314,7 @@
     "state": "uploaded",
     "size": 356186474,
     "digest": "sha256:9eedf37ed2dd2f5b0e3d5ada449b5ff571e428c92b2d70f0df42cc0133549fa3",
-    "download_count": 0,
+    "download_count": 2,
     "created_at": "2026-12-23T16:06:05Z",
     "updated_at": "2026-12-23T16:06:44Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_windows_arm64.exe.debugsymbols.zip"
@@ -1329,7 +1329,7 @@
     "state": "uploaded",
     "size": 69733312,
     "digest": "sha256:d1b9d80b0e2d70901f38042565cd27ef442d20e6130223c0ddbcc5c04b07d1dd",
-    "download_count": 16,
+    "download_count": 67,
     "created_at": "2026-12-23T15:32:27Z",
     "updated_at": "2026-12-23T15:32:39Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_windows_arm64.exe.zip"
@@ -1344,7 +1344,7 @@
     "state": "uploaded",
     "size": 5493,
     "digest": "sha256:2c9c9994d9d84807fcd46ed3a61d8e73d32fef25a84305c8695c5caacc5d2e16",
-    "download_count": 17,
+    "download_count": 117,
     "created_at": "2026-12-23T15:37:48Z",
     "updated_at": "2026-12-23T15:37:48Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/SHA512-SUMS.txt"
