@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 76404589,
     "digest": null,
-    "download_count": 476,
+    "download_count": 478,
     "created_at": "2023-09-18T18:51:51Z",
     "updated_at": "2023-09-18T18:51:56Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/godot-lib.4.1.stable.template_release.aar"
@@ -114,7 +114,7 @@
     "state": "uploaded",
     "size": 816985078,
     "digest": null,
-    "download_count": 3436,
+    "download_count": 3437,
     "created_at": "2023-09-18T18:50:27Z",
     "updated_at": "2023-09-18T18:51:16Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_export_templates.tpz"
@@ -129,7 +129,7 @@
     "state": "uploaded",
     "size": 47255485,
     "digest": null,
-    "download_count": 568,
+    "download_count": 569,
     "created_at": "2023-09-18T18:51:18Z",
     "updated_at": "2023-09-18T18:51:21Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_linux.x86_32.zip"
@@ -144,7 +144,7 @@
     "state": "uploaded",
     "size": 54429497,
     "digest": null,
-    "download_count": 4076,
+    "download_count": 4082,
     "created_at": "2023-09-18T18:51:22Z",
     "updated_at": "2023-09-18T18:51:26Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_linux.x86_64.zip"
@@ -174,7 +174,7 @@
     "state": "uploaded",
     "size": 313211057,
     "digest": null,
-    "download_count": 828,
+    "download_count": 829,
     "created_at": "2023-09-18T18:51:58Z",
     "updated_at": "2023-09-18T18:52:21Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_mono_export_templates.tpz"
@@ -189,7 +189,7 @@
     "state": "uploaded",
     "size": 55191162,
     "digest": null,
-    "download_count": 565,
+    "download_count": 567,
     "created_at": "2023-09-18T18:52:22Z",
     "updated_at": "2023-09-18T18:52:26Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_mono_linux_x86_32.zip"
@@ -204,7 +204,7 @@
     "state": "uploaded",
     "size": 62378576,
     "digest": null,
-    "download_count": 2338,
+    "download_count": 2341,
     "created_at": "2023-09-18T18:52:27Z",
     "updated_at": "2023-09-18T18:52:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_mono_linux_x86_64.zip"
@@ -219,7 +219,7 @@
     "state": "uploaded",
     "size": 112651920,
     "digest": null,
-    "download_count": 1090,
+    "download_count": 1092,
     "created_at": "2023-09-18T18:52:32Z",
     "updated_at": "2023-09-18T18:52:38Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_mono_macos.universal.zip"
@@ -234,7 +234,7 @@
     "state": "uploaded",
     "size": 57513241,
     "digest": null,
-    "download_count": 641,
+    "download_count": 646,
     "created_at": "2023-09-18T18:52:39Z",
     "updated_at": "2023-09-18T18:52:56Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_mono_win32.zip"
@@ -249,7 +249,7 @@
     "state": "uploaded",
     "size": 62235786,
     "digest": null,
-    "download_count": 4407,
+    "download_count": 4411,
     "created_at": "2023-09-18T18:52:57Z",
     "updated_at": "2023-09-18T18:53:01Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_mono_win64.zip"
@@ -294,7 +294,7 @@
     "state": "uploaded",
     "size": 54144986,
     "digest": null,
-    "download_count": 20103,
+    "download_count": 20114,
     "created_at": "2023-09-18T18:51:41Z",
     "updated_at": "2023-09-18T18:51:45Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.1-stable/Godot_v4.1-stable_win64.exe.zip"
