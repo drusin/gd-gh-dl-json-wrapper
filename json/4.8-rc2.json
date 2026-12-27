@@ -9,7 +9,7 @@
     "state": "uploaded",
     "size": 55664424,
     "digest": "sha256:430489912bfabb27080ded0e2cfed32c9192f417b4010f4ee917df45da493c64",
-    "download_count": 242,
+    "download_count": 249,
     "created_at": "2026-12-04T15:36:20Z",
     "updated_at": "2026-12-04T15:37:17Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/godot-4.8-rc2.tar.xz"
@@ -24,7 +24,7 @@
     "state": "uploaded",
     "size": 87,
     "digest": "sha256:f93e837b638dec208c8030a7ab51ed8620e8965a22fcc3ba2958e7774e87152c",
-    "download_count": 14,
+    "download_count": 15,
     "created_at": "2026-12-04T15:37:18Z",
     "updated_at": "2026-12-04T15:37:18Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/godot-4.8-rc2.tar.xz.sha256"
@@ -489,7 +489,7 @@
     "state": "uploaded",
     "size": 1351007815,
     "digest": "sha256:e89b0137a6d37098e748b5f1ced729af067c8e54f23ec4e0423d6496f4d163ba",
-    "download_count": 1455,
+    "download_count": 1460,
     "created_at": "2026-12-04T15:41:40Z",
     "updated_at": "2026-12-04T15:44:08Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_export_templates.tpz"
@@ -609,7 +609,7 @@
     "state": "uploaded",
     "size": 66431448,
     "digest": "sha256:5789eb2899e6b3a2e12a84ce4c7b7d176e5bdff079c2f20df028cb32c6ed4cbd",
-    "download_count": 4300,
+    "download_count": 4316,
     "created_at": "2026-12-04T15:44:33Z",
     "updated_at": "2026-12-04T15:44:42Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_linux.x86_64.zip"
@@ -1344,7 +1344,7 @@
     "state": "uploaded",
     "size": 5460,
     "digest": "sha256:cdabe687d6c2c299820454512e1a3d1d60abe50a7e2109fe3ddcae4290b4ef4d",
-    "download_count": 2064,
+    "download_count": 2068,
     "created_at": "2026-12-04T15:50:43Z",
     "updated_at": "2026-12-04T15:50:43Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/SHA512-SUMS.txt"
