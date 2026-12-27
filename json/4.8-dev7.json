@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 107100563,
     "digest": "sha256:727553d359e55c8fb9430130277ec01004f5f03548eda09da09dcd4579c74340",
-    "download_count": 312,
+    "download_count": 314,
     "created_at": "2026-10-01T14:33:27Z",
     "updated_at": "2026-10-01T14:33:38Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-dev7/godot-lib.4.8.dev7.template_release.aar"
@@ -99,7 +99,7 @@
     "state": "uploaded",
     "size": 811348714,
     "digest": "sha256:9e349f5a874d9a74659796f9c5533a55897546cb7bcf578591c14522848f7a02",
-    "download_count": 36,
+    "download_count": 39,
     "created_at": "2026-10-01T14:36:13Z",
     "updated_at": "2026-10-01T14:37:38Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-dev7/Godot_native_debug_symbols.4.8.dev7.template_release.android.zip"
@@ -219,7 +219,7 @@
     "state": "uploaded",
     "size": 1436879719,
     "digest": "sha256:95c2677555b4f66c7eeca1a41368674703497e1907aad3fe56576423ca3c8cc6",
-    "download_count": 2677,
+    "download_count": 2680,
     "created_at": "2026-10-01T14:40:58Z",
     "updated_at": "2026-10-01T14:43:28Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-dev7/Godot_v4.8-dev7_export_templates.tpz"
@@ -279,7 +279,7 @@
     "state": "uploaded",
     "size": 78291528,
     "digest": "sha256:d7e694472969d49a61076df34a7cc89c0e4348629bc06c7db8d094952ceba778",
-    "download_count": 8833,
+    "download_count": 8853,
     "created_at": "2026-10-01T14:43:57Z",
     "updated_at": "2026-10-01T14:44:06Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-dev7/Godot_v4.8-dev7_linux.x86_64.zip"

@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 79764014,
     "digest": null,
-    "download_count": 280,
+    "download_count": 282,
     "created_at": "2023-11-13T10:57:40Z",
     "updated_at": "2023-11-13T10:58:00Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2-beta6/godot-lib.4.2.beta6.mono.template_release.aar"
@@ -84,7 +84,7 @@
     "state": "uploaded",
     "size": 177061651,
     "digest": null,
-    "download_count": 666,
+    "download_count": 668,
     "created_at": "2023-11-13T10:54:00Z",
     "updated_at": "2023-11-13T10:54:33Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2-beta6/Godot_v4.2-beta6_android_editor.apk"
@@ -174,7 +174,7 @@
     "state": "uploaded",
     "size": 93759422,
     "digest": null,
-    "download_count": 1247,
+    "download_count": 1249,
     "created_at": "2023-11-13T10:57:07Z",
     "updated_at": "2023-11-13T10:57:20Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2-beta6/Godot_v4.2-beta6_macos.universal.zip"
@@ -204,7 +204,7 @@
     "state": "uploaded",
     "size": 51040419,
     "digest": null,
-    "download_count": 445,
+    "download_count": 448,
     "created_at": "2023-11-13T10:59:50Z",
     "updated_at": "2023-11-13T10:59:57Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2-beta6/Godot_v4.2-beta6_mono_linux_arm32.zip"
@@ -234,7 +234,7 @@
     "state": "uploaded",
     "size": 54070183,
     "digest": null,
-    "download_count": 476,
+    "download_count": 478,
     "created_at": "2023-11-13T11:00:06Z",
     "updated_at": "2023-11-13T11:00:14Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2-beta6/Godot_v4.2-beta6_mono_linux_x86_32.zip"
@@ -324,7 +324,7 @@
     "state": "uploaded",
     "size": 48991579,
     "digest": null,
-    "download_count": 514,
+    "download_count": 516,
     "created_at": "2023-11-13T10:57:26Z",
     "updated_at": "2023-11-13T10:57:33Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2-beta6/Godot_v4.2-beta6_win32.exe.zip"
@@ -339,7 +339,7 @@
     "state": "uploaded",
     "size": 48273245,
     "digest": null,
-    "download_count": 4015,
+    "download_count": 4017,
     "created_at": "2023-11-13T10:57:33Z",
     "updated_at": "2023-11-13T10:57:40Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2-beta6/Godot_v4.2-beta6_win64.exe.zip"
