@@ -9,7 +9,7 @@
     "state": "uploaded",
     "size": 131844863,
     "digest": null,
-    "download_count": 694,
+    "download_count": 696,
     "created_at": "2023-09-19T18:05:54Z",
     "updated_at": "2023-09-19T18:06:01Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-beta5/Godot_v3.5-beta5_android_editor.apk"
@@ -69,7 +69,7 @@
     "state": "uploaded",
     "size": 35879343,
     "digest": null,
-    "download_count": 464,
+    "download_count": 468,
     "created_at": "2023-09-19T18:06:42Z",
     "updated_at": "2023-09-19T18:06:44Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-beta5/Godot_v3.5-beta5_linux_headless.64.zip"
@@ -174,7 +174,7 @@
     "state": "uploaded",
     "size": 38611309,
     "digest": null,
-    "download_count": 484,
+    "download_count": 486,
     "created_at": "2023-09-19T18:07:29Z",
     "updated_at": "2023-09-19T18:07:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-beta5/Godot_v3.5-beta5_x11.64.zip"
@@ -249,7 +249,7 @@
     "state": "uploaded",
     "size": 68332441,
     "digest": null,
-    "download_count": 430,
+    "download_count": 433,
     "created_at": "2023-09-19T18:08:51Z",
     "updated_at": "2023-09-19T18:08:55Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-beta5/Godot_v3.5-beta5_mono_linux_headless_64.zip"
@@ -264,7 +264,7 @@
     "state": "uploaded",
     "size": 20690724,
     "digest": null,
-    "download_count": 474,
+    "download_count": 478,
     "created_at": "2023-09-19T18:08:56Z",
     "updated_at": "2023-09-19T18:08:58Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-beta5/Godot_v3.5-beta5_mono_linux_server_64.zip"
@@ -324,7 +324,7 @@
     "state": "uploaded",
     "size": 65221991,
     "digest": null,
-    "download_count": 438,
+    "download_count": 440,
     "created_at": "2023-09-19T18:09:17Z",
     "updated_at": "2023-09-19T18:09:21Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-beta5/Godot_v3.5-beta5_mono_x11_32.zip"
@@ -354,7 +354,7 @@
     "state": "uploaded",
     "size": 57036734,
     "digest": null,
-    "download_count": 435,
+    "download_count": 437,
     "created_at": "2023-09-19T18:09:27Z",
     "updated_at": "2023-09-19T18:09:31Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5-beta5/godot-lib.3.5.beta5.mono.release.aar"
