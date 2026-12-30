@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 59818136,
     "digest": null,
-    "download_count": 483,
+    "download_count": 486,
     "created_at": "2023-09-19T12:34:07Z",
     "updated_at": "2023-09-19T12:34:12Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/godot-lib.3.5.1.stable.mono.release.aar"
@@ -114,7 +114,7 @@
     "state": "uploaded",
     "size": 576109816,
     "digest": null,
-    "download_count": 5074,
+    "download_count": 5087,
     "created_at": "2023-09-19T12:30:38Z",
     "updated_at": "2023-09-19T12:31:15Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/Godot_v3.5.1-stable_export_templates.tpz"
@@ -129,7 +129,7 @@
     "state": "uploaded",
     "size": 36986272,
     "digest": null,
-    "download_count": 1972,
+    "download_count": 1979,
     "created_at": "2023-09-19T12:31:16Z",
     "updated_at": "2023-09-19T12:31:19Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/Godot_v3.5.1-stable_linux_headless.64.zip"
@@ -144,7 +144,7 @@
     "state": "uploaded",
     "size": 14563530,
     "digest": null,
-    "download_count": 624,
+    "download_count": 626,
     "created_at": "2023-09-19T12:31:21Z",
     "updated_at": "2023-09-19T12:31:22Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/Godot_v3.5.1-stable_linux_server.64.zip"
@@ -189,7 +189,7 @@
     "state": "uploaded",
     "size": 20903084,
     "digest": null,
-    "download_count": 547,
+    "download_count": 549,
     "created_at": "2023-09-19T12:33:26Z",
     "updated_at": "2023-09-19T12:33:28Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/Godot_v3.5.1-stable_mono_linux_server_64.zip"
@@ -234,7 +234,7 @@
     "state": "uploaded",
     "size": 66678462,
     "digest": null,
-    "download_count": 1696,
+    "download_count": 1698,
     "created_at": "2023-09-19T12:33:50Z",
     "updated_at": "2023-09-19T12:33:55Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/Godot_v3.5.1-stable_mono_win64.zip"
@@ -264,7 +264,7 @@
     "state": "uploaded",
     "size": 72520063,
     "digest": null,
-    "download_count": 951,
+    "download_count": 954,
     "created_at": "2023-09-19T12:34:01Z",
     "updated_at": "2023-09-19T12:34:06Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/Godot_v3.5.1-stable_mono_x11_64.zip"
@@ -309,7 +309,7 @@
     "state": "uploaded",
     "size": 32794770,
     "digest": null,
-    "download_count": 905,
+    "download_count": 909,
     "created_at": "2023-09-19T12:31:32Z",
     "updated_at": "2023-09-19T12:31:35Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/Godot_v3.5.1-stable_win32.exe.zip"
@@ -324,7 +324,7 @@
     "state": "uploaded",
     "size": 38127125,
     "digest": null,
-    "download_count": 13001,
+    "download_count": 13005,
     "created_at": "2023-09-19T12:31:36Z",
     "updated_at": "2023-09-19T12:31:39Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/Godot_v3.5.1-stable_win64.exe.zip"
@@ -354,7 +354,7 @@
     "state": "uploaded",
     "size": 39724482,
     "digest": null,
-    "download_count": 2653,
+    "download_count": 2657,
     "created_at": "2023-09-19T12:31:51Z",
     "updated_at": "2023-09-19T12:31:59Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.5.1-stable/Godot_v3.5.1-stable_x11.64.zip"

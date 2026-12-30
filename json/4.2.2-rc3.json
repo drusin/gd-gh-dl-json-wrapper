@@ -39,7 +39,7 @@
     "state": "uploaded",
     "size": 80162259,
     "digest": null,
-    "download_count": 360,
+    "download_count": 364,
     "created_at": "2024-04-09T21:28:36Z",
     "updated_at": "2024-04-09T21:28:55Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/godot-lib.4.2.2.rc3.mono.template_release.aar"
@@ -84,7 +84,7 @@
     "state": "uploaded",
     "size": 179160352,
     "digest": null,
-    "download_count": 515,
+    "download_count": 518,
     "created_at": "2024-04-09T21:25:17Z",
     "updated_at": "2024-04-09T21:25:40Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_android_editor.apk"
@@ -114,7 +114,7 @@
     "state": "uploaded",
     "size": 41756467,
     "digest": null,
-    "download_count": 445,
+    "download_count": 448,
     "created_at": "2024-04-09T21:27:34Z",
     "updated_at": "2024-04-09T21:27:41Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_linux.arm32.zip"
@@ -129,7 +129,7 @@
     "state": "uploaded",
     "size": 44531385,
     "digest": null,
-    "download_count": 416,
+    "download_count": 417,
     "created_at": "2024-04-09T21:27:41Z",
     "updated_at": "2024-04-09T21:27:48Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_linux.arm64.zip"
@@ -144,7 +144,7 @@
     "state": "uploaded",
     "size": 44606546,
     "digest": null,
-    "download_count": 451,
+    "download_count": 454,
     "created_at": "2024-04-09T21:27:48Z",
     "updated_at": "2024-04-09T21:27:54Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_linux.x86_32.zip"
@@ -159,7 +159,7 @@
     "state": "uploaded",
     "size": 45323158,
     "digest": null,
-    "download_count": 1268,
+    "download_count": 1270,
     "created_at": "2024-04-09T21:27:55Z",
     "updated_at": "2024-04-09T21:28:02Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_linux.x86_64.zip"
@@ -174,7 +174,7 @@
     "state": "uploaded",
     "size": 94673310,
     "digest": null,
-    "download_count": 904,
+    "download_count": 906,
     "created_at": "2024-04-09T21:28:03Z",
     "updated_at": "2024-04-09T21:28:15Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_macos.universal.zip"
@@ -189,7 +189,7 @@
     "state": "uploaded",
     "size": 859497675,
     "digest": null,
-    "download_count": 553,
+    "download_count": 554,
     "created_at": "2024-04-09T21:28:56Z",
     "updated_at": "2024-04-09T21:30:54Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_mono_export_templates.tpz"
@@ -204,7 +204,7 @@
     "state": "uploaded",
     "size": 54696563,
     "digest": null,
-    "download_count": 409,
+    "download_count": 410,
     "created_at": "2024-04-09T21:30:54Z",
     "updated_at": "2024-04-09T21:31:02Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_mono_linux_arm32.zip"
@@ -264,7 +264,7 @@
     "state": "uploaded",
     "size": 107886126,
     "digest": null,
-    "download_count": 899,
+    "download_count": 903,
     "created_at": "2024-04-09T21:31:28Z",
     "updated_at": "2024-04-09T21:31:42Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_mono_macos.universal.zip"
@@ -294,7 +294,7 @@
     "state": "uploaded",
     "size": 61812801,
     "digest": null,
-    "download_count": 2413,
+    "download_count": 2415,
     "created_at": "2024-04-09T21:31:52Z",
     "updated_at": "2024-04-09T21:32:00Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_mono_win64.zip"
@@ -324,7 +324,7 @@
     "state": "uploaded",
     "size": 49454261,
     "digest": null,
-    "download_count": 506,
+    "download_count": 508,
     "created_at": "2024-04-09T21:28:21Z",
     "updated_at": "2024-04-09T21:28:28Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_win32.exe.zip"
@@ -339,7 +339,7 @@
     "state": "uploaded",
     "size": 48711720,
     "digest": null,
-    "download_count": 2927,
+    "download_count": 2929,
     "created_at": "2024-04-09T21:28:29Z",
     "updated_at": "2024-04-09T21:28:35Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/4.2.2-rc3/Godot_v4.2.2-rc3_win64.exe.zip"
