@@ -54,7 +54,7 @@
     "state": "uploaded",
     "size": 34800583,
     "digest": null,
-    "download_count": 397,
+    "download_count": 400,
     "created_at": "2023-09-19T19:10:18Z",
     "updated_at": "2023-09-19T19:10:21Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.4-beta1/Godot_v3.4-beta1_linux_headless.64.zip"
@@ -69,7 +69,7 @@
     "state": "uploaded",
     "size": 13001631,
     "digest": null,
-    "download_count": 406,
+    "download_count": 408,
     "created_at": "2023-09-19T19:10:22Z",
     "updated_at": "2023-09-19T19:10:23Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.4-beta1/Godot_v3.4-beta1_linux_server.64.zip"
@@ -234,7 +234,7 @@
     "state": "uploaded",
     "size": 66799049,
     "digest": null,
-    "download_count": 375,
+    "download_count": 377,
     "created_at": "2023-09-19T19:12:14Z",
     "updated_at": "2023-09-19T19:12:19Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.4-beta1/Godot_v3.4-beta1_mono_linux_headless_64.zip"
@@ -264,7 +264,7 @@
     "state": "uploaded",
     "size": 100493281,
     "digest": null,
-    "download_count": 424,
+    "download_count": 426,
     "created_at": "2023-09-19T19:12:23Z",
     "updated_at": "2023-09-19T19:12:29Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.4-beta1/Godot_v3.4-beta1_mono_osx.universal.zip"
@@ -294,7 +294,7 @@
     "state": "uploaded",
     "size": 63766143,
     "digest": null,
-    "download_count": 455,
+    "download_count": 456,
     "created_at": "2023-09-19T19:12:35Z",
     "updated_at": "2023-09-19T19:12:39Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.4-beta1/Godot_v3.4-beta1_mono_win64.zip"
@@ -339,7 +339,7 @@
     "state": "uploaded",
     "size": 52665145,
     "digest": null,
-    "download_count": 370,
+    "download_count": 373,
     "created_at": "2023-09-19T19:12:55Z",
     "updated_at": "2023-09-19T19:12:58Z",
     "browser_download_url": "https://github.com/godotengine/godot-builds/releases/download/3.4-beta1/godot-lib.3.4.beta1.mono.release.aar"
